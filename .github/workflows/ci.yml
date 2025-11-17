@@ -1,0 +1,13 @@
+name: CI Pipeline Test
+
+on:
+  push:
+    branches: [ "*" ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Message
+        run: echo "CI/CD pipeline executed successfully"
